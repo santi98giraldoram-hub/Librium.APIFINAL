@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Librium.API/Librium.API.csproj" />
+  <Project Path="Librium.DataAcces/Librium.DataAcces.csproj" />
+  <Project Path="Librium.Domain/Librium.Domain.csproj" />
+</Solution>
